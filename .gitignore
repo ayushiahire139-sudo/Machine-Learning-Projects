@@ -1,0 +1,39 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter & MLflow artifacts
+.ipynb_checkpoints/
+mlruns/
+*.pkl
+*.joblib
+*.model
+
+# Large local datasets
+*.csv
+*.xlsx
+*.parquet
+data/raw/
+!datasets/README.md
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temp
+*.log
+*.tmp
